@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<DataVectorMappingList>
+    <DataVectorMapping name="DV10_[FPR]"/>
+    <DataVectorMapping name="DV11_[WVPR@PRODUCER]"/>
+    <DataVectorMapping name="DV12_[WVIR@INJECTOR]"/>
+    <DataVectorMapping name="DV13_[WMCTL@PRODUCER]"/>
+    <DataVectorMapping name="DV14_[WMCTL@INJECTOR]"/>
+    <DataVectorMapping name="DV1_[FOE]"/>
+    <DataVectorMapping name="DV2_[FOPT]"/>
+    <DataVectorMapping name="DV3_[FWCT]"/>
+    <DataVectorMapping name="DV4_[FWPR]"/>
+    <DataVectorMapping name="DV5_[FWIR]"/>
+    <DataVectorMapping name="DV6_[WBHP@INJECTOR]"/>
+    <DataVectorMapping name="DV7_[WBHP@PRODUCER]"/>
+    <DataVectorMapping name="DV8_[FOPR]"/>
+    <DataVectorMapping name="DV9_[FWIT]"/>
+</DataVectorMappingList>

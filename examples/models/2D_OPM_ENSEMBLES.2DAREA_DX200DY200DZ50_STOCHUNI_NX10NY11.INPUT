@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<InputParameters Version="2020.1">
+    <RealisationWeights></RealisationWeights>
+    <Parameter>
+        <Header>
+            <Name>INDEX</Name>
+            <Description>New Parameter</Description>
+            <UUID>261b30ab-00a0-4c57-8f8e-2511b0688b50</UUID>
+            <Active>true</Active>
+            <ValueType>Double</ValueType>
+            <DefaultValue>0.0</DefaultValue>
+            <Type>DESIGN</Type>
+            <Digits>0</Digits>
+            <PriorWeight>1.0</PriorWeight>
+            <Units></Units>
+        </Header>
+        <TargetFiles>
+            <File mode="replace">2DAREA_DX200DY200DZ50_STOCHUNI_NX10NY11.TMPL</File>
+        </TargetFiles>
+        <Limits>
+            <StartValue>0.0</StartValue>
+            <LowerLimit>0.0</LowerLimit>
+            <UpperLimit>199.0</UpperLimit>
+            <StepSize>0.1</StepSize>
+            <Distribution followsRanges="true">Uniform(0.0,199.0,0.1,0.9)</Distribution>
+            <Levels followsRanges="true">0.0,199.0</Levels>
+            <BaseLevel>0.0</BaseLevel>
+        </Limits>
+        <Values></Values>
+    </Parameter>
+</InputParameters>

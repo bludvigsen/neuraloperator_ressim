@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<MEPOCycle Version="2020.1">
+    <Header>
+        <Name>2DAREA_DX200DY200DZ50_STOCHUNI_NX10NY11</Name>
+        <Comment>
+            <Title></Title>
+            <Body></Body>
+        </Comment>
+        <StartTime>Mon Sep 01 09:52:57 +0200 2025</StartTime>
+        <CycleDirectory>2DAREA_DX200DY200DZ50_STOCHUNI_NX10NY11</CycleDirectory>
+        <CycleId>14</CycleId>
+        <ParentId>0</ParentId>
+    </Header>
+    <Preferences>
+        <LaunchSimulator launchType="parallel" maxConcurrent="32"/>
+        <BaseCase>1D_DX50DY100DZ50_PERM10000_PORO22_NOPC_OPM</BaseCase>
+        <SimulatorType>SIMULATOR_NOT_SET</SimulatorType>
+        <DefaultGlobalValue>NaN</DefaultGlobalValue>
+        <MaxRepeatedSimulations>0</MaxRepeatedSimulations>
+        <DelayBtwSimulations>1</DelayBtwSimulations>
+        <DelayBtwSimulationTasks>0</DelayBtwSimulationTasks>
+        <MaxSimulationDuration>2147483647</MaxSimulationDuration>
+        <EclipseSettings>
+            <AbscissaName></AbscissaName>
+            <MinAbscissaValue>0.0</MinAbscissaValue>
+            <UpperCaseExtensions>true</UpperCaseExtensions>
+        </EclipseSettings>
+        <OptimizationSettings>
+            <SearchDirection>maximum</SearchDirection>
+            <PriorWeight>0.0</PriorWeight>
+        </OptimizationSettings>
+        <CycleObjective>UncertaintyQuantification</CycleObjective>
+    </Preferences>
+    <ExperimentTableColumns>
+        <Column>5d958b4f-fc8e-44ab-8a8a-f28849ad137b</Column>
+        <Column>1d67aaf2-925d-4864-8bc0-ec2c182e5a0e</Column>
+        <Column>e83eec91-e4f7-4f46-b8d2-feafaecf1623</Column>
+        <Column>11cef4f1-f311-4601-86d3-b4f399a48f9b</Column>
+        <Column>88e6da1c-b0b0-4ecc-ac1d-a0c9f354e325</Column>
+        <Column>9f8f9e87-415d-49d2-92f4-9ace698331e7</Column>
+        <Column>90ddbec6-3b3f-44ef-a72d-c3114368730a</Column>
+        <Column>9d19f275-60e2-4ed2-a196-c8c44d946235</Column>
+        <Column>4ca5693a-28ab-4ee6-af39-ea4ef842e302</Column>
+    </ExperimentTableColumns>
+    <Filter/>
+    <TaskList>
+        <Task sequenceNumber="1">
+            <Name>CreateDirectory</Name>
+            <Arguments/>
+        </Task>
+        <Task sequenceNumber="2">
+            <Name>Preprocessor</Name>
+            <Arguments>
+                <Argument name="Python Script"></Argument>
+            </Arguments>
+        </Task>
+        <Task sequenceNumber="3">
+            <Name>ProgramLauncher</Name>
+            <Arguments>
+                <Argument name="ExternalProgram">/cifsmount/bjolud/Asset-data/GRIEG_AASEN/Petrel/User/bjolud/PHD/2D/TMPL/run_opm_2DAREA_DX200DY200DZ50_STOCHUNI_NX10NY11.sh</Argument>
+                <Argument name="Parameters"></Argument>
+                <Argument name="WorkingDirectory"></Argument>
+            </Arguments>
+        </Task>
+        <Task sequenceNumber="4">
+            <Name>Postprocessor</Name>
+            <Arguments>
+                <Argument name="PythonScript"></Argument>
+            </Arguments>
+        </Task>
+        <Task sequenceNumber="5">
+            <Name>ResultSaver</Name>
+            <Arguments>
+                <Argument name="Savedirectory">SAVE</Argument>
+                <Argument name="Files to save">*.OBI, *.MINC, *.UNSMRY, *.SMSPEC</Argument>
+            </Arguments>
+        </Task>
+    </TaskList>
+    <MethodList>
+        <Method Uuid="d907eccd-b8c5-43cf-a2bc-111a1ebacaaa">
+            <MethodGroup>LatinHypercube</MethodGroup>
+            <SelectedMethod>LatinHypercube</SelectedMethod>
+            <NumberOfIterations>1</NumberOfIterations>
+            <NumberOfFinishedIterations>1</NumberOfFinishedIterations>
+            <Options>
+                <Option name="populationSize" type="java.lang.Integer">200</Option>
+            </Options>
+            <MethodOptions>
+                <Option name="seed" type="java.lang.Integer">1234</Option>
+                <Option name="populationSize" type="java.lang.Integer">200</Option>
+            </MethodOptions>
+        </Method>
+    </MethodList>
+    <WeightFunctionList/>
+    <PlateauRateDefinition targetSource="fileBasedTarget">
+        <FieldPhase>oil</FieldPhase>
+        <Offset>0.0</Offset>
+        <DropLimit>0</DropLimit>
+        <TargetFile></TargetFile>
+        <Threshold>0.0</Threshold>
+        <StartDay>0</StartDay>
+        <YearlyDecline>0.0</YearlyDecline>
+        <SummaryFile></SummaryFile>
+    </PlateauRateDefinition>
+</MEPOCycle>

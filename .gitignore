@@ -79,3 +79,10 @@ target/
 
 #Ipython Notebook
 .ipynb_checkpoints
+
+*.pkl.gz
+*.amltmp
+*.DATA
+*.MINC
+*.log
+examples/models/*.txt

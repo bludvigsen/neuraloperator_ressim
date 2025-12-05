@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OtherParameters Version="2020.1">
+    <DefaultSection>
+        <DefaultParameter>
+            <Name>COMPLETE</Name>
+            <Description>True, if the simulation has at least one response parameter with a value.</Description>
+            <UUID>5d958b4f-fc8e-44ab-8a8a-f28849ad137b</UUID>
+            <Active>true</Active>
+            <ValueType>Boolean</ValueType>
+            <DefaultValue>false</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>CONDITION_FULFILLED</Name>
+            <Description>If the uncertainty parameters fulfill all defined conditions, this flag will be true, otherwise false.</Description>
+            <UUID>337f1a35-5b58-439f-b0e6-0d27da3f020b</UUID>
+            <Active>true</Active>
+            <ValueType>Boolean</ValueType>
+            <DefaultValue>true</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>D-SELECTED</Name>
+            <Description>True, if the simulation was selected by a design method.</Description>
+            <UUID>14bcd636-c8b8-4de3-b4f7-f5abc7136b92</UUID>
+            <Active>true</Active>
+            <ValueType>Boolean</ValueType>
+            <DefaultValue>false</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>DATASET</Name>
+            <Description>Number of the simulation in an iteration.</Description>
+            <UUID>11cef4f1-f311-4601-86d3-b4f399a48f9b</UUID>
+            <Active>true</Active>
+            <ValueType>Integer</ValueType>
+            <DefaultValue>2147483647</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>DESIGN</Name>
+            <Description></Description>
+            <UUID>97535ed2-dce4-40a7-9d9d-fa680cadb246</UUID>
+            <Active>true</Active>
+            <ValueType>Boolean</ValueType>
+            <DefaultValue>true</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>EXPERIMENT_STATUS</Name>
+            <Description>Actual status of the simulation.</Description>
+            <UUID>afc8e74f-9662-40b2-b742-d0561c8ed728</UUID>
+            <Active>true</Active>
+            <ValueType>ExpStatus</ValueType>
+            <DefaultValue>UNKNOWN</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>EXTERNAL_DATA_REFERENCE</Name>
+            <Description>Reference to an external data source attached to this simulation (e.g. a path to the 'saved data'.</Description>
+            <UUID>352aaa41-4e23-425c-97c2-33f021cb30ca</UUID>
+            <Active>true</Active>
+            <ValueType>String</ValueType>
+            <DefaultValue>unknown</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>FILTER</Name>
+            <Description>True, if the simulation does match the filter criteria.</Description>
+            <UUID>1d67aaf2-925d-4864-8bc0-ec2c182e5a0e</UUID>
+            <Active>true</Active>
+            <ValueType>Boolean</ValueType>
+            <DefaultValue>true</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>GENERATOR</Name>
+            <Description>Name of the method that created the simulation.</Description>
+            <UUID>88e6da1c-b0b0-4ecc-ac1d-a0c9f354e325</UUID>
+            <Active>true</Active>
+            <ValueType>String</ValueType>
+            <DefaultValue>unknown</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>HOSTNAME</Name>
+            <Description>Name of the host where this simulation was evaluated.</Description>
+            <UUID>51a8b31a-50c6-4f1f-be06-937e5c869d47</UUID>
+            <Active>true</Active>
+            <ValueType>String</ValueType>
+            <DefaultValue>unknown</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>ID</Name>
+            <Description>ID of the simulation (for internal purposes only).</Description>
+            <UUID>99fef8db-1d5f-4307-915d-7a8725d0393b</UUID>
+            <Active>true</Active>
+            <ValueType>Integer</ValueType>
+            <DefaultValue>-1</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>INITIAL_STARTING_POINT_EXPERIMENT_UUID</Name>
+            <Description>The source simulation (initial starting point as a uuid) for a sequence of generated simulations.</Description>
+            <UUID>c9a38c9c-960e-4105-896c-987fe7f16656</UUID>
+            <Active>true</Active>
+            <ValueType>String</ValueType>
+            <DefaultValue>unknown</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>ISSIMPLEX</Name>
+            <Description>True, if the parameter is part of a simplex body.</Description>
+            <UUID>6315e354-9856-4f74-94ec-cac75ba45caf</UUID>
+            <Active>true</Active>
+            <ValueType>Boolean</ValueType>
+            <DefaultValue>false</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>ITERATION</Name>
+            <Description>Number of the iteration.</Description>
+            <UUID>f612d04a-c88d-4678-97ed-9c3e7df98e61</UUID>
+            <Active>true</Active>
+            <ValueType>Integer</ValueType>
+            <DefaultValue>2147483647</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>NUMBER</Name>
+            <Description>Consecutive number whithin this cycle.</Description>
+            <UUID>e83eec91-e4f7-4f46-b8d2-feafaecf1623</UUID>
+            <Active>true</Active>
+            <ValueType>Integer</ValueType>
+            <DefaultValue>2147483647</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>PARENT_UUID</Name>
+            <Description></Description>
+            <UUID>ba1a992a-bb9c-4640-bb71-5e458f55e483</UUID>
+            <Active>true</Active>
+            <ValueType>String</ValueType>
+            <DefaultValue>unknown</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>PROXYEXPECTATION</Name>
+            <Description></Description>
+            <UUID>389e4e40-2333-432d-9883-af6379a195de</UUID>
+            <Active>true</Active>
+            <ValueType>Double</ValueType>
+            <DefaultValue>NaN</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>REALISATION</Name>
+            <Description></Description>
+            <UUID>bceddf07-b63a-435c-81cd-ddb56c9125be</UUID>
+            <Active>true</Active>
+            <ValueType>Integer</ValueType>
+            <DefaultValue>0</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>SIMSTARTTIME</Name>
+            <Description>Simulation start date and time.</Description>
+            <UUID>87713619-53b6-47fc-8295-ac662284b25e</UUID>
+            <Active>true</Active>
+            <ValueType>String</ValueType>
+            <DefaultValue>unknown</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>SIMTIME</Name>
+            <Description>Simulation time in seconds.</Description>
+            <UUID>9d4a3eff-7866-4d52-be06-568ef00c783f</UUID>
+            <Active>true</Active>
+            <ValueType>Integer</ValueType>
+            <DefaultValue>0</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>SIMULATIONS</Name>
+            <Description>Number of attempts to simulate this simulation.</Description>
+            <UUID>03a7bb94-18a3-4cca-8332-9de4c4ff8000</UUID>
+            <Active>true</Active>
+            <ValueType>Integer</ValueType>
+            <DefaultValue>0</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>STATUS</Name>
+            <Description>Current status of the simulation task process.</Description>
+            <UUID>9f8f9e87-415d-49d2-92f4-9ace698331e7</UUID>
+            <Active>true</Active>
+            <ValueType>String</ValueType>
+            <DefaultValue>unknown</DefaultValue>
+        </DefaultParameter>
+        <DefaultParameter>
+            <Name>UUID</Name>
+            <Description>Unique identifier (uuid) for an simulation.</Description>
+            <UUID>44cb2191-1adb-4af1-9ef1-b14e04d2ef9c</UUID>
+            <Active>true</Active>
+            <ValueType>String</ValueType>
+            <DefaultValue>unknown</DefaultValue>
+        </DefaultParameter>
+    </DefaultSection>
+    <DynamicSection>
+        <DynamicParameter>
+            <Name>STEP(INDEX)</Name>
+            <Description></Description>
+            <UUID>5c26b498-eff4-429e-86e7-0b90a9cd7fcf</UUID>
+            <Active>true</Active>
+            <ValueType>Double</ValueType>
+            <DefaultValue>NaN</DefaultValue>
+        </DynamicParameter>
+    </DynamicSection>
+</OtherParameters>
